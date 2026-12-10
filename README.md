@@ -1,5 +1,4 @@
 <div align="center">
-
   <h1><strong>
     Hi!&nbsp;
   </strong></h1>
@@ -7,12 +6,7 @@
   <h3><strong>
     I'm currently studying Systems Analysis and Development in SENAI Suíço-Brasileiro <br />
   </strong></h3>
-
-  <br />
-
 </div>
-
-<hr />
 
 <h2>Languages</h2>
 <p align="left">
@@ -21,8 +15,6 @@
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
 </p>
-
-<hr />
 
 <h2>Tools & Frameworks</h2>
 <p align="left">
